@@ -1,0 +1,194 @@
+[
+  {
+    "id": "bottle-box",
+    "type": 0,
+    "image": "bottle-box.jpg",
+    "prompt": [
+      560.1142577932001,
+      143.8635864064,
+      609.1059570049,
+      193.6413574144
+    ],
+    "depth": "depth/bottle-box.npz",
+    "task": "box"
+  },
+  {
+    "id": "microphone-point",
+    "type": 1,
+    "image": "microphone-point.jpg",
+    "prompt": [
+      307.48,
+      223.64
+    ],
+    "depth": "depth/microphone-point.npz",
+    "task": "point"
+  },
+  {
+    "id": "washing-machine",
+    "type": 2,
+    "image": "washing-machine.jpg",
+    "prompt": "washing machine",
+    "depth": "depth/washing-machine.npz",
+    "task": "label"
+  },
+  {
+    "id": "teapot",
+    "type": 3,
+    "image": "teapot.jpg",
+    "prompt": "the teapot used to pour a brewed drink into a cup",
+    "depth": "depth/teapot.npz",
+    "task": "category_aware_description"
+  },
+  {
+    "id": "herd-farthest",
+    "type": 3,
+    "image": "cow.jpg",
+    "prompt": "Locate the cow whose 3D center is farthest from the object described as \"the cow standing under the bare tree on the right\".",
+    "depth": "depth/cow.npz",
+    "task": "spatial_reasoning"
+  },
+  {
+    "id": "helmet",
+    "type": 3,
+    "image": "helmet.jpg",
+    "prompt": "If a player wanted to protect their head from an impact, what should they put on?",
+    "depth": "depth/helmet.npz",
+    "task": "knowledge_reasoning"
+  },
+  {
+    "id": "storage-box",
+    "type": 3,
+    "image": "storage-box.jpg",
+    "prompt": "Locate the storage box whose 3D center is closest to the object described as \"the illuminated wooden wall unit holding rows of liquor bottles behind the bar\".",
+    "depth": "depth/storage-box.npz",
+    "task": "spatial_reasoning"
+  },
+  {
+    "id": "kitchen-oven",
+    "type": 3,
+    "image": "bottle-box.jpg",
+    "prompt": "Which appliance below the stovetop would you use to bake bread?",
+    "depth": "depth/bottle-box.npz",
+    "task": "knowledge_reasoning"
+  },
+  {
+    "id": "kitchen-faucet",
+    "type": 3,
+    "image": "bottle-box.jpg",
+    "prompt": "the faucet above the kitchen sink",
+    "depth": "depth/bottle-box.npz",
+    "task": "category_aware_description"
+  },
+  {
+    "id": "kitchen-stovetop",
+    "type": 3,
+    "image": "bottle-box.jpg",
+    "prompt": "the row of burners directly above the oven",
+    "depth": "depth/bottle-box.npz",
+    "task": "category_free_description"
+  },
+  {
+    "id": "stage-guitar",
+    "type": 2,
+    "image": "microphone-point.jpg",
+    "prompt": "guitar",
+    "depth": "depth/microphone-point.npz",
+    "task": "label"
+  },
+  {
+    "id": "stage-cymbal",
+    "type": 3,
+    "image": "microphone-point.jpg",
+    "prompt": "the flat metal disc above the drums",
+    "depth": "depth/microphone-point.npz",
+    "task": "category_free_description"
+  },
+  {
+    "id": "laundry-iron-box",
+    "type": 0,
+    "image": "washing-machine.jpg",
+    "prompt": [
+      327,
+      205,
+      367,
+      262
+    ],
+    "depth": "depth/washing-machine.npz",
+    "task": "box"
+  },
+  {
+    "id": "laundry-bottle-point",
+    "type": 1,
+    "image": "washing-machine.jpg",
+    "prompt": [
+      271,
+      227
+    ],
+    "depth": "depth/washing-machine.npz",
+    "task": "point"
+  },
+  {
+    "id": "tea-cup-box",
+    "type": 0,
+    "image": "teapot.jpg",
+    "prompt": [
+      128,
+      260,
+      197,
+      350
+    ],
+    "depth": "depth/teapot.npz",
+    "task": "box"
+  },
+  {
+    "id": "tea-hat",
+    "type": 3,
+    "image": "teapot.jpg",
+    "prompt": "the hat on the person on the right",
+    "depth": "depth/teapot.npz",
+    "task": "category_aware_description"
+  },
+  {
+    "id": "field-cone-nearest",
+    "type": 3,
+    "image": "helmet.jpg",
+    "prompt": "Locate the traffic cone whose 3D center is closest to the object described as \"the white shelf on the left holding orange coolers\".",
+    "depth": "depth/helmet.npz",
+    "task": "spatial_reasoning"
+  },
+  {
+    "id": "field-football",
+    "type": 1,
+    "image": "helmet.jpg",
+    "prompt": [
+      301,
+      119
+    ],
+    "depth": "depth/helmet.npz",
+    "task": "point"
+  },
+  {
+    "id": "field-cone",
+    "type": 3,
+    "image": "helmet.jpg",
+    "prompt": "the orange tapered marker on the right of the pair on the field",
+    "depth": "depth/helmet.npz",
+    "task": "category_free_description"
+  },
+  {
+    "id": "shop-fan",
+    "type": 2,
+    "image": "storage-box.jpg",
+    "prompt": "fan",
+    "depth": "depth/storage-box.npz",
+    "task": "label"
+  },
+  {
+    "id": "tea-sunglasses",
+    "type": 3,
+    "image": "teapot.jpg",
+    "prompt": "What could the person on the right put on to protect their eyes from the sun’s glare?",
+    "depth": "depth/teapot.npz",
+    "task": "knowledge_reasoning"
+  }
+]

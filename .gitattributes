@@ -1,0 +1,7 @@
+# Local resources are not part of the source release.
+/data export-ignore
+/datasets export-ignore
+/output export-ignore
+/models export-ignore
+/thirdparty export-ignore
+/third_party export-ignore

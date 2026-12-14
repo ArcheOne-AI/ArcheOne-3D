@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="44" viewBox="0 0 196 44" fill="none" role="img" aria-label="ArcheOne-3D">
+  <g stroke="#6E9BFF" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M16 4 29 11.5v15L16 34 3 26.5v-15Z"/>
+    <path d="M3 11.5 16 19l13-7.5M16 19v15"/>
+  </g>
+  <text x="38" y="30.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-1.1" fill="#F2F5FB">ArcheOne<tspan fill="#7FA8FF">-3D</tspan></text>
+</svg>
