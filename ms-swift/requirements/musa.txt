@@ -1,2 +1,0 @@
-torchada>=0.1.89
-transformers>=5.2.0
