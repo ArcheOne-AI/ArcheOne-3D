@@ -20,9 +20,10 @@
 
 <p align="center">
   <a href="https://archeone-ai.github.io/ArcheOne-3D"><img alt="Project page" src="https://img.shields.io/badge/Project-Page-14917F?style=for-the-badge"></a>
-  <a href="https://arxiv.org/search/?query=ArcheOne-3D&searchtype=all"><img alt="Paper: arXiv" src="https://img.shields.io/badge/Paper-arXiv-B31B1B?style=for-the-badge"></a>
+  <a href="https://arxiv.org/abs/2612.19038v1"><img alt="Paper: arXiv" src="https://img.shields.io/badge/Paper-arXiv-B31B1B?style=for-the-badge"></a>
   <a href="https://huggingface.co/ArcheOne-AI/ArcheOne-3D"><img alt="Model: Hugging Face" src="https://img.shields.io/badge/Model-Hugging%20Face-FFD21E?style=for-the-badge"></a>
   <a href="https://huggingface.co/datasets/ArcheOne-AI/ArcheOne-3D-Data"><img alt="Dataset: Hugging Face" src="https://img.shields.io/badge/Dataset-Coming%20soon-FFD21E?style=for-the-badge"></a>
+  <a href="https://huggingface.co/datasets/ArcheOne-AI/ArcheOne-3D-Bench"><img alt="Dataset: Hugging Face" src="https://img.shields.io/badge/Benchmark-HUGGINGFACE-FFD21E?style=for-the-badge"></a>
   <a href="https://github.com/ArcheOne-AI/ArcheOne-3D"><img alt="Code" src="https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge"></a>
   <a href="LICENSE"><img alt="License: Apache-2.0" src="https://img.shields.io/badge/License-Apache%202.0-6B7280?style=for-the-badge"></a>
   <img alt="Python 3.12" src="https://img.shields.io/badge/Python-3.12-1F3D75?style=for-the-badge">
@@ -237,7 +238,7 @@ python scripts/inference.py \
   title   = {ArcheOne-3D: Grounding Any 3D Object in the Wild},
   author  = {Liang, Dingkang and Tu, Sifan and Zhao, Yilin and Tan, Luofei and
              Zhou, Xin and Wu, Xianjin and Guan, Yiran and Bai, Xiang},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2612.19038},
   year    = {2026}
 }
 ```
