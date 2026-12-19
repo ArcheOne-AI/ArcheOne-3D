@@ -41,7 +41,10 @@ def task_messages(task: str, depth_mode: str, intrinsic: list, name: str) -> lis
         # Reuse evaluation message formats; no language subtype is required at the CLI.
         if name.endswith("?"):
             task = "knowledge_reasoning"
-        elif name.lower().startswith("all "):
+        elif name.lower().startswith(("all ", "locate all ")):
+            # Spatial prompts on the project page already include the verb.
+            if name.lower().startswith("locate all "):
+                name = name[len("locate "):]
             task = "spatial_reasoning"
         else:
             task = "category_free_description"
