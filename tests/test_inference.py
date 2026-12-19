@@ -25,6 +25,22 @@ class InferenceTests(unittest.TestCase):
                     self.assertEqual(text.count("<bbox>"), int(task == "box"))
                     self.assertEqual(text.count("<point>"), int(task == "point"))
 
+    def test_locate_all_matches_bare_all_prompt(self):
+        k = np.eye(3).tolist()
+        target = "all cups within 1 meter of the blue bowl"
+        for mode in ("wo_depth", "with_depth"):
+            expected = inference.task_messages("natural_language", mode, k, target)
+            self.assertIn("all matching entries", expected[-1]["content"])
+            for prefix in ("Locate ", "locate "):
+                with self.subTest(mode=mode, prefix=prefix):
+                    actual = inference.task_messages("natural_language", mode, k, prefix + target)
+                    self.assertEqual(actual, expected)
+
+    def test_single_target_with_all_in_description(self):
+        prompt = "the cup closest to all the plates"
+        messages = inference.task_messages("natural_language", "wo_depth", np.eye(3).tolist(), prompt)
+        self.assertIn("exactly one object", messages[-1]["content"])
+
     def test_release_examples(self):
         rows = json.loads(inference.EXAMPLES.read_text())
         self.assertEqual({r["type"] for r in rows}, set(range(4)))
